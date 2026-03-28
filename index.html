@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,22 +8,24 @@
 </head>
 <body> 
 
+    <!-- navbar -->
     <div class="w-full bg-gradient-to-br from-blue-600 via-blue-400 to-blue-800 text-white fixed top-0 left-0 right-0 z-10 ">
         <nav class="flex justify-between items-center w-full max-w-6xl mx-auto px-4 py-4 shadow-lg">
 
         <h1 class="text-4xl ">☀️ Sun</h1>
 
         <ul class="flex gap-8 text-lg">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#cta">Contact</a></li>
             
-            </ul>
+        </ul>
     </nav>
 
     </div>
 
-    <div class="bg-gradient-to-br from-gray-800 to-gray-900 text-white">
+    <!-- hero section -->
+    <div id="home" class="bg-gradient-to-br from-gray-800 to-gray-900 text-white">
         <div class="flex items-center justify-between w-full max-w-6xl mx-auto min-h-[700px] px-4 pt-24 pb-12 gap-12">
         <div class="max-w-md flex flex-col gap-4">  
             <h1 class="text-3xl font-bold">All About the Sun</h1>
@@ -45,6 +47,96 @@
     </div>
 
 
+        <!-- information section -->
+        <div id="about" class="bg-gradient-to-br from-blue-50 via-blue-100 to-blue-500 w-full text-gray-800 py-12">
+
+            <div class="flex flex-col gap-12 w-full lg:max-w-9/12 mx-auto px-4 py-12">
+
+            
+                <h1 class="text-3xl font-bold text-center mt-12">The Sun Facts</h1>
+
+
+                <div class="flex gap-8 flex-col lg:flex-row">
+
+                    <div class="border border-2 border-red-300 bg-white rounded-lg p-4 flex-1 text-center shadow-lg hover:scale-102 transition duration-300">
+                        <img src="images/sun.png" alt="Sun" class="w-full lg:max-w-[200px] mx-auto rounded-lg" />
+                        <p class="mt-4 " >
+                            Equator circumference: 4,379,000 km.<br/>
+                            Radius: 695,700 km
+                        </p>
+                    </div>
+
+                    <div class="border border-2 border-red-300 bg-white rounded-lg p-4 flex-1 text-center shadow-lg">
+                        <img src="images/sun.png" alt="Sun" class="w-full lg:max-w-[200px] mx-auto rounded-lg" />
+                        <p class="mt-4 " >
+                        The core is the hottest part of the Sun, at 15 million degrees Celsius.
+                        </p>
+                    </div>
+
+                    <div class="border border-2 border-red-300 bg-white rounded-lg p-4 flex-1 text-center shadow-lg">
+                        <img src="images/sun.png" alt="Sun" class="w-full lg:max-w-[200px] mx-auto rounded-lg" />
+                        <p class="mt-4 " >
+                        The Sun is a ball of gas and plasma - around 91% of it is hydrogen gas.
+                        </p>
+                    </div>
+
+
+                    <div class="border border-2 border-red-300 bg-white rounded-lg p-4 flex-1 text-center shadow-lg">
+                        <img src="images/sun.png" alt="Sun" class="w-full lg:max-w-[200px] mx-auto rounded-lg" />
+                        <p class="mt-4 " >
+                        In addition to hydrogen and helium, scientists have detected at least 65 other elements in the Sun. The most abundant of these include oxygen, carbon, nitrogen, silicon, magnesium, neon, iron, and sulphur.
+                        </p>
+                    </div>
+
+
+                
+                </div>
+
+        </div>
+        </div>  
+
+
+        <!-- blockquote section -->
+        <div class="bg-gradient-to-br from-slate-50 via-blue-100 to-slate-100 w-full text-gray-800 h-[400px]">
+            <div class="w-full lg:w-9/12 m-auto px-4 h-full flex justify-center items-center gap-4 flex-col">
+                <blockquote class="w-full lg:w-9/12 border-l-4 border-blue-500 pl-6 italic text-gray-700 text-3xl">
+                    "The sun is but a morning star." 
+                </blockquote>
+                <p class="w-full lg:w-9/12 mt-4 text-right text-gray-800 font-semibold text-2xl">
+                    - Henry David Thoreau
+                </p>
+            </div>
+        </div>
+
+     
+        <!-- CTA -->
+        <div id="cta" class="bg-gradient-to-br from-sky-500 via-blue-200 to-sky-500 w-full text-gray-800 h-[500px] flex items-center justify-center">
+
+    
+            <div class="flex lg:w-9/12 m-auto px-4  bg-gradient-to-r from-sky-600 to-blue-600 rounded-lg shadow-lg items-center justify-around flex-col lg:flex-row ">
+
+                <div class="flex flex-col p-12 gap-4">
+                    <h2 class="text-3xl font-bold text-gray-100">
+                        Don't miss a thing
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-100 leading-relaxed w-11/12">
+                        Receive email updates about our news, science, exhibitions, events and more.
+                    </p>
+                </div>
+
+                <button class="border-2 border-white  text-white px-8 py-4 rounded-lg hover:bg-blue-700 hover:border-blue-50 transition duration-300 h-fit">
+                    Sign Up 
+                </button>
+            </div>
+        </div>
+
+
+        <div class="  w-full bg-gradient-to-br from-gray-800 to-gray-900 text-white text-center py-12">
+            <p class="text-xl">&copy; 2024 Sun. All rights reserved.</p>        
+
+    </div>
+     
+    </div>
 
 </body>
 </html>
